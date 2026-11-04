@@ -1,9 +1,10 @@
-# Conditions d'utilisation — ApMail, ApGuard, ApUtils, ApLFG
+# Conditions d'utilisation — bots Discord Car League
 
-**Dernière mise à jour : 26 octobre 2026**
+**Dernière mise à jour : 4 novembre 2026**
 
-Ces conditions s'appliquent aux bots Discord **ApMail**, **ApGuard**, **ApUtils**
-et **ApLFG** (« les Bots »). En utilisant l'un d'eux, ou en l'installant sur votre
+Ces conditions s'appliquent aux bots Discord **Car League ModMail**,
+**Car League Support**, **Car League Utility**, **Car League LFG**,
+**Car League Tracker** et **CARLEAGUEGUARD** (« les Bots »). En utilisant l'un d'eux, ou en l'installant sur votre
 serveur, vous les acceptez. Si vous ne les acceptez pas, n'utilisez pas les Bots.
 
 ---
@@ -12,8 +13,7 @@ serveur, vous les acceptez. Si vous ne les acceptez pas, n'utilisez pas les Bots
 
 Les Bots sont développés et hébergés par **Aparn Studios**.
 
-Certaines fonctions s'appuient sur des services tiers — Discord, NationsGlory,
-Roblox, Recube. Les Bots ne sont **ni édités, ni approuvés, ni soutenus** par
+Certaines fonctions s'appuient sur des services tiers — Discord, Roblox. Les Bots ne sont **ni édités, ni approuvés, ni soutenus** par
 ces services.
 
 ---
@@ -22,15 +22,16 @@ ces services.
 
 | Bot | Rôle |
 |---|---|
-| **ApMail** | Tickets et demandes. Un membre contacte l'équipe d'un serveur par message privé ; la conversation est relayée dans un salon dédié côté équipe. Plusieurs joueurs peuvent être associés à un même ticket, un ticket peut être transféré, et un avis peut être laissé à la clôture. |
-| **ApGuard** | Protection du serveur Discord sur lequel il est installé. |
-| **ApUtils** | Tutoriels, aide et outils, avec un wiki consultable depuis Discord. |
-| **ApLFG** | Recherche de coéquipiers pour Car League : demandes de groupe, candidatures et réponses, sur le serveur LFG ou depuis les messages privés. |
+| **Car League ModMail** | Tickets et demandes. Un membre contacte l'équipe d'un serveur par message privé ; la conversation est relayée dans un salon dédié côté équipe. Plusieurs joueurs peuvent être associés à un même ticket, un ticket peut être transféré, et un avis peut être laissé à la clôture. |
+| **Car League Support** | Le support du jeu Car League, sur le même principe que Car League ModMail. |
+| **Car League Utility** | Outils du serveur : messages, salons de commandes, salons vocaux temporaires, niveaux Discord. |
+| **Car League LFG** | Recherche de coéquipiers pour Car League : demandes de groupe, candidatures et réponses, sur le serveur LFG ou depuis les messages privés. |
+| **Car League Tracker** | Profil Car League d'un joueur et joueurs du match en cours. |
+| **CARLEAGUEGUARD** | Protection du serveur Discord sur lequel il est installé, et liaison du compte Roblox. |
 
-Chaque Bot peut recevoir des **modules** liés à un jeu — NationsGlory, Roblox.
-Quand un module est activé, le Bot peut afficher des **données de jeu publiques**
-(pays et grade d'un joueur, état d'un jeu Roblox, etc.), et le compte **Recube**
-qu'un joueur a choisi de lier.
+Chaque Bot peut recevoir des **modules** liés à un jeu, comme Roblox. Quand un
+module est activé, le Bot peut afficher des **données de jeu** (état d'un jeu
+Roblox, profil et statistiques Car League d'un joueur, etc.).
 
 Le service est fourni **gratuitement** et **en l'état**.
 
@@ -41,7 +42,7 @@ Le service est fourni **gratuitement** et **en l'état**.
 - Vous devez respecter les
   [conditions d'utilisation de Discord](https://discord.com/terms) et les
   [règles de la communauté Discord](https://discord.com/guidelines).
-- Pour ouvrir un ticket avec ApMail, vous devez être membre d'un serveur sur
+- Pour ouvrir un ticket, vous devez être membre d'un serveur sur
   lequel il est configuré.
 - Pour installer un Bot sur un serveur, vous devez y avoir les permissions
   nécessaires. Vous êtes alors responsable de sa configuration et de l'usage
@@ -57,7 +58,7 @@ En utilisant les Bots, vous vous engagez à **ne pas** :
 - transmettre des contenus illégaux, haineux, harcelants, menaçants ou à caractère
   sexuel impliquant des mineurs ;
 - usurper l'identité d'un tiers, y compris d'un membre d'une équipe, ni lier un
-  compte de jeu ou un compte Recube qui n'est pas le vôtre ;
+  compte de jeu qui n'est pas le vôtre ;
 - tenter d'exploiter, de contourner ou de perturber le fonctionnement des Bots ;
 - utiliser les Bots pour diffuser du spam, de la publicité non sollicitée ou des
   liens malveillants ;
@@ -97,8 +98,7 @@ l'intermédiaire des Bots.
 
 ## 7. Données de jeu
 
-Les données de jeu affichées proviennent de sources tierces (API publique de
-NationsGlory, Roblox, Recube). Elles peuvent être incomplètes, en retard ou
+Les données de jeu affichées proviennent de Roblox et du jeu Car League. Elles peuvent être incomplètes, en retard ou
 indisponibles.
 Les Bots n'offrent aucune garantie sur leur exactitude.
 
